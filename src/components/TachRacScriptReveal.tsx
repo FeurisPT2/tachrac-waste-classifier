@@ -721,7 +721,9 @@ export function TachRacScriptReveal() {
               d="M3.07 2.07h1.86v.86H3.07z M2.07 3.07h3.86v1.86H2.07z M3.07 5.07h1.86v.86H3.07z"
             />
           </svg>
-          {activePreset.label} · {activePreset.fontName}
+          <span className="tr-script-caption-text">
+            {activePreset.label} · {activePreset.fontName}
+          </span>
         </span>
         <button
           type="button"

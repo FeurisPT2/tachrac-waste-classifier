@@ -13,6 +13,7 @@ import {
   getCocoLabelVi,
   mapBboxToDisplayRect,
   selectPrimaryDetection,
+  shouldShowDetectionHint,
   type DetectedObject,
   type LoadedObjectDetector,
 } from '../services/objectDetector';
@@ -194,8 +195,11 @@ export function CameraScanner({
               ? analyzeBottleMaterialCue(video, cropRect)
               : undefined;
           const items = fuseDetectionsWithClassifier(primary, rawItems, { bottleMaterialCue });
-          const summary = `${getCocoLabelVi(primary.class)} · ${Math.round(primary.score * 100)}%`;
-          drawOverlay(primary, items[0], video, isMirrored);
+          const showHint = shouldShowDetectionHint(primary, items[0]);
+          const summary = showHint
+            ? `${getCocoLabelVi(primary.class)} · ${Math.round(primary.score * 100)}%`
+            : null;
+          drawOverlay(showHint ? primary : null, items[0], video, isMirrored);
           return { items, summary };
         }
       }

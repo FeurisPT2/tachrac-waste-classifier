@@ -447,6 +447,22 @@ export function fuseDetectionsWithClassifier(
     .sort((a, b) => b.probability - a.probability);
 }
 
+export function shouldShowDetectionHint(
+  primary: DetectedObject,
+  topPrediction?: PredictionItem
+): boolean {
+  const cls = primary.class.toLowerCase().trim();
+  const prior = COCO_WASTE_PRIORS[cls];
+  if (!topPrediction || !prior) {
+    return primary.score >= 0.45;
+  }
+  const topCategory = resolveWasteGuide(topPrediction.className).categoryId;
+  if ((prior[topCategory] ?? 0) > 0) {
+    return true;
+  }
+  return primary.score >= 0.65 && topPrediction.probability < 0.65;
+}
+
 export function mapBboxToDisplayRect(
   bbox: [number, number, number, number],
   videoWidth: number,

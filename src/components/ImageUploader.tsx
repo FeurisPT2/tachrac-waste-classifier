@@ -8,6 +8,7 @@ import {
   fuseDetectionsWithClassifier,
   getCocoLabelVi,
   selectPrimaryDetection,
+  shouldShowDetectionHint,
   type LoadedObjectDetector,
 } from '../services/objectDetector';
 
@@ -93,7 +94,10 @@ export function ImageUploader({
                 ? analyzeBottleMaterialCue(img, cropRect)
                 : undefined;
             items = fuseDetectionsWithClassifier(primary, rawItems, { bottleMaterialCue });
-            setDetectedLabel(`${getCocoLabelVi(primary.class)} · ${Math.round(primary.score * 100)}%`);
+            const showHint = shouldShowDetectionHint(primary, items[0]);
+            setDetectedLabel(
+              showHint ? `${getCocoLabelVi(primary.class)} · ${Math.round(primary.score * 100)}%` : null
+            );
           } else {
             setDetectedLabel(null);
             items = await predictFromElement(loadedModel, img);

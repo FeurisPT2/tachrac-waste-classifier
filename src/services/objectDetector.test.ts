@@ -5,6 +5,7 @@ import {
   getCocoLabelVi,
   mapBboxToDisplayRect,
   selectPrimaryDetection,
+  shouldShowDetectionHint,
   type DetectedObject,
 } from './objectDetector';
 import type { PredictionItem } from '../types/waste';
@@ -163,5 +164,20 @@ describe('mapBboxToDisplayRect and getCocoLabelVi', () => {
   it('returns Vietnamese labels for common COCO waste items', () => {
     expect(getCocoLabelVi('bottle')).toBe('Chai');
     expect(getCocoLabelVi('banana')).toBe('Chuối / Vỏ chuối');
+  });
+});
+
+describe('shouldShowDetectionHint', () => {
+  it('shows hint when detected COCO object matches the classifier waste category', () => {
+    const bottle: DetectedObject = { class: 'bottle', score: 0.66, bbox: [100, 80, 120, 240] };
+    expect(shouldShowDetectionHint(bottle, { className: 'Nhựa tái chế', probability: 0.79 })).toBe(true);
+  });
+
+  it('hides misleading low-confidence or conflicting hints when classifier is confident', () => {
+    const weakMetal: DetectedObject = { class: 'fork', score: 0.31, bbox: [80, 60, 140, 120] };
+    expect(shouldShowDetectionHint(weakMetal, { className: 'Giấy & Carton', probability: 0.81 })).toBe(false);
+
+    const misboxedPin: DetectedObject = { class: 'bottle', score: 0.45, bbox: [100, 80, 100, 160] };
+    expect(shouldShowDetectionHint(misboxedPin, { className: 'Pin', probability: 0.95 })).toBe(false);
   });
 });
