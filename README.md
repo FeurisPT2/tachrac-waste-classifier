@@ -1,6 +1,6 @@
 # TachRac — AI phân loại rác tức thì trên trình duyệt
 
-Đồ án 2 — **CSC00004 Nhập môn Công nghệ Thông tin**, Khoa Công nghệ Thông tin, Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM.
+Đồ án 2 — **CSC00004 Nhập môn Công nghệ Thông tin** (Giảng viên: Trần Huy Bân, Bùi Trường Giang), Khoa Công nghệ Thông tin, Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM.
 
 **TachRac** giúp nhận diện và gợi ý phân loại rác tức thì qua **webcam** hoặc **ảnh tải lên**, dành cho học sinh, sinh viên và tích hợp vào các thiết bị tự động hóa. Mọi xử lý chạy **100% cục bộ trên trình duyệt** bằng TensorFlow.js (`0 MB` ảnh gửi lên máy chủ).
 
