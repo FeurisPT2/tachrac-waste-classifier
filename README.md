@@ -61,3 +61,9 @@ node scripts/verify-model.mjs   # kiểm tra model TF.js với ảnh mẫu
 1. Push code lên nhánh `master` (hoặc `main`) của repo công khai.
 2. Trong **Settings → Pages**, chọn **Source: GitHub Actions**.
 3. Workflow `.github/workflows/deploy.yml` tự động chạy `npm test`, `npm run build` và đăng thư mục `dist/` lên GitHub Pages.
+
+## Bộ thử và kết quả
+- Bảng tự thử (Google Sheets): (sẽ cập nhập link)
+- Bộ thử gồm 15 lần thử, chia 3 loại: bình thường, điều kiện khác, vật lạ.
+- Mỗi thành viên phụ trách ít nhất 3 lần, có ghi tên trong bảng.
+- Hai phiên bản được chạy lại đúng bộ thử này để so sánh tỉ lệ đúng.
