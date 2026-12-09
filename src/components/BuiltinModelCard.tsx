@@ -44,9 +44,6 @@ export function BuiltinModelCard({
 
       <p className="t-small muted">
         Mô hình phân loại 7 nhóm (6 loại rác và Nền / Vật lạ) do nhóm huấn luyện và tích hợp sẵn trên web — mở trang là quét ngay.
-        {loadedModel.kind === 'tm' && loadedModel.modelName
-          ? ` (${loadedModel.modelName})`
-          : ''}
       </p>
 
       {isDemo ? (
