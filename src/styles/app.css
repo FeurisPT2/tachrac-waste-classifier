@@ -897,7 +897,7 @@ main > section#ai-mistakes.tr-mistakes-heading-only {
   padding-block: var(--s-8);
 }
 #ai-mistakes .section-head {
-  margin-bottom: 0;
+  margin-bottom: var(--s-5);
 }
 @media (max-width: 639px) {
   main > section#ai-mistakes.tr-mistakes-heading-only {
