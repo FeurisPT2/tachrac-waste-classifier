@@ -1,10 +1,10 @@
 # TachRac — AI phân loại rác tức thì trên trình duyệt
 
-Đồ án 2 — **CSC00004 Nhập môn Công nghệ Thông tin**, Khoa Công nghệ Thông tin, Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM.
+Đồ án 2 — **CSC00004 Nhập môn Công nghệ Thông tin** (Giảng viên: Trần Huy Bân, Bùi Trường Giang), Khoa Công nghệ Thông tin, Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM.
 
 **TachRac** giúp nhận diện và gợi ý phân loại rác tức thì qua **webcam** hoặc **ảnh tải lên**, dành cho học sinh, sinh viên và tích hợp vào các thiết bị tự động hóa. Mọi xử lý chạy **100% cục bộ trên trình duyệt** bằng TensorFlow.js (`0 MB` ảnh gửi lên máy chủ).
 
-## 🔗 Link website
+## Link website
 
 - **Trang giới thiệu:** https://feurispt2.github.io/tachrac-waste-classifier/
 - **Trang quét trực tiếp:** https://feurispt2.github.io/tachrac-waste-classifier/scanner.html
@@ -15,7 +15,7 @@ Mở trên điện thoại: quét mã QR dẫn tới trang chủ hoặc trang m�
 ## Cấu trúc 3 trang & 5 phần yêu cầu
 
 - **Trang giới thiệu (`index.html`):**
-  1. **Giới thiệu** — tên AI (`TachRac`), công việc phân loại 7 nhóm rác, đối tượng sử dụng, kèm khung demo tương tác & hiệu ứng WebGL (`grain-gradient`, `cursor-spotlight`).
+  1. **Giới thiệu** — tên AI (`TachRac`), công việc phân loại 7 nhóm nhận diện, đối tượng sử dụng, kèm khung demo tương tác & hiệu ứng WebGL (`grain-gradient`, `cursor-spotlight`).
   2. **Hướng dẫn dùng** — đặt từng món rác, khoảng cách tối ưu `20–40 cm`, mẹo ánh sáng & phông nền (`edge-glow`, `counter-rolls`).
   3. **Mục "AI sai khi nào?"** — 3 trường hợp dễ nhầm thực tế nhóm ghi nhận (*ly nhựa dính đồ ăn*, *lon nước bị bóp méo*, *ngược sáng hoặc rác chồng chéo*) kèm lý do dự đoán.
   4. **Thành viên nhóm** — vai trò và đóng góp của từng thành viên.
@@ -63,7 +63,8 @@ node scripts/verify-model.mjs   # kiểm tra model TF.js với ảnh mẫu
 3. Workflow `.github/workflows/deploy.yml` tự động chạy `npm test`, `npm run build` và đăng thư mục `dist/` lên GitHub Pages.
 
 ## Bộ thử và kết quả
-- Bảng tự thử (Google Sheets): (sẽ cập nhập link)
+
+- Bảng tự thử (Google Sheets): (sẽ cập nhật link)
 - Bộ thử gồm 15 lần thử, chia 3 loại: bình thường, điều kiện khác, vật lạ.
 - Mỗi thành viên phụ trách ít nhất 3 lần, có ghi tên trong bảng.
 - Hai phiên bản được chạy lại đúng bộ thử này để so sánh tỉ lệ đúng.
