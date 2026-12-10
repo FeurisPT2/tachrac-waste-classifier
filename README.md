@@ -64,7 +64,8 @@ node scripts/verify-model.mjs   # kiểm tra model TF.js với ảnh mẫu
 
 ## Bộ thử và kết quả
 
-- Bảng tự thử (Google Sheets): (sẽ cập nhật link)
-- Bộ thử gồm 15 lần thử, chia 3 loại: bình thường, điều kiện khác, vật lạ.
-- Mỗi thành viên phụ trách ít nhất 3 lần, có ghi tên trong bảng.
-- Hai phiên bản được chạy lại đúng bộ thử này để so sánh tỉ lệ đúng.
+- **Bảng tự thử & biểu đồ (Google Sheets):** https://docs.google.com/spreadsheets/d/13f4590tKfrjcqYGsKPiXBcTysa9Yix0rQE0I8x08eGg/edit?usp=sharing
+- **Thư mục 18 ảnh bộ thử (Google Drive):** https://drive.google.com/drive/folders/1mKLbXXBmvHS5hWEEQ3LVFOa4uwurkDKX
+- Bộ thử gồm **18 ảnh lặp lại (36 lượt thử trên 2 phiên bản)**, chia đều 3 loại: 6 bình thường, 6 điều kiện khác, 6 vật lạ.
+- Đủ 6 thành viên, mỗi thành viên phụ trách đúng 3 lần ở cả 2 phiên bản và ghi rõ tên trong bảng.
+- Kết quả so sánh 2 phiên bản trên cùng bộ thử: **Phiên bản 1 đạt `44,4%` (8/18)** → **Phiên bản 2 đạt `94,4%` (17/18)** (**`+50,0%`**).
