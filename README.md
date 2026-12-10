@@ -68,4 +68,4 @@ node scripts/verify-model.mjs   # kiểm tra model TF.js với ảnh mẫu
 - **Thư mục 18 ảnh bộ thử (Google Drive):** https://drive.google.com/drive/folders/1mKLbXXBmvHS5hWEEQ3LVFOa4uwurkDKX
 - Bộ thử gồm **18 ảnh lặp lại (36 lượt thử trên 2 phiên bản)**, chia đều 3 loại: 6 bình thường, 6 điều kiện khác, 6 vật lạ.
 - Đủ 6 thành viên, mỗi thành viên phụ trách đúng 3 lần ở cả 2 phiên bản và ghi rõ tên trong bảng.
-- Kết quả so sánh 2 phiên bản trên cùng bộ thử: **Phiên bản 1 đạt `44,4%` (8/18)** → **Phiên bản 2 đạt `94,4%` (17/18)** (**`+50,0%`**).
+- Kết quả so sánh 2 phiên bản trên cùng bộ thử: **Phiên bản 1 đạt `33,3%` (6/18)** → **Phiên bản 2 đạt `94,4%` (17/18)** (**`+61,1%`**).
