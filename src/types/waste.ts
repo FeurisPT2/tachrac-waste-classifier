@@ -1,3 +1,4 @@
+// Định nghĩa cấu trúc dữ liệu kết quả phân loại rác
 export type WasteCategoryId =
   | 'plastic'
   | 'paper'
