@@ -18,7 +18,7 @@ Mở trên điện thoại: quét mã QR dẫn tới trang chủ hoặc trang m�
   1. **Giới thiệu** — tên AI (`TachRac`), công việc phân loại 7 nhóm nhận diện, đối tượng sử dụng, kèm khung demo tương tác & hiệu ứng WebGL (`grain-gradient`, `cursor-spotlight`).
   2. **Hướng dẫn dùng** — đặt từng món rác, khoảng cách tối ưu `20–40 cm`, mẹo ánh sáng & phông nền (`edge-glow`, `counter-rolls`).
   3. **Mục "AI sai khi nào?"** — 3 trường hợp dễ nhầm thực tế nhóm ghi nhận (*ly nhựa dính đồ ăn*, *lon nước bị bóp méo*, *ngược sáng hoặc rác chồng chéo*) kèm lý do dự đoán.
-  4. **Thành viên nhóm** — vai trò và đóng góp của từng thành viên.
+  4. **Thành viên nhóm** — cập nhật phần phân công vai trò và đóng góp của từng thành viên.
 - **Trang quét rác (`scanner.html`):**
   5. **Khung dùng thử riêng biệt** — hỗ trợ **Tải ảnh** (kéo thả, chọn từ máy hoặc 7 ảnh mẫu thử nhanh) và **Webcam** (đổi camera trước/sau, chụp & lưu), hiện lớp AI đoán, tỉ lệ %, gợi ý thùng rác theo **7 nhóm** và lưu lịch sử quét bằng Cookie (30 ngày).
 - **Trang hướng dẫn chi tiết (`guide.html`):**
